@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="UTF-8">
+    <title>Timer</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <div class="container">
+        <div class="drag-region"></div>
+        <button id="closeBtn" class="close-btn">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round">
+                <line x1="18" y1="6" x2="6" y2="18"></line>
+                <line x1="6" y1="6" x2="18" y2="18"></line>
+            </svg>
+        </button>
+        <div class="timer-display" id="timer">25:00</div>
+        <div class="controls">
+            <button id="toggleBtn" class="control-btn play-icon">▶</button>
+            <button id="resetBtn" class="control-btn reset-icon">↺</button>
+        </div>
+    </div>
+    <script src="renderer.js"></script>
+</body>
+
+</html>
